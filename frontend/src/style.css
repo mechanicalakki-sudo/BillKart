@@ -1,0 +1,25 @@
+:root{--bg:#f1f3f6;--card:#fff;--ink:#172033;--line:#dde1e8;--main:#2453d4;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#10131a;--card:#1a1f2b;--ink:#e8ebf2;--line:#303848;--main:#3d6ae8}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}
+h1,nav button{text-transform:capitalize}
+.app{display:flex;min-height:100vh}nav{display:flex;flex-direction:column;gap:6px;padding:16px;width:210px;background:var(--card)}
+main{flex:1;padding:20px;min-width:0}
+button,input,select{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+button{background:var(--main);color:#fff;cursor:pointer}button:disabled{opacity:.5}
+nav button{background:none;color:var(--ink);text-align:left}nav .on{background:var(--main);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end}
+label{display:grid;gap:4px}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+.bar{display:flex;gap:8px;margin:6px 0}.bar span{background:var(--main);border-radius:4px}
+.login{max-width:340px;margin:12vh auto;display:grid;gap:10px}
+@media(max-width:700px){.app{display:block}nav{width:100%;flex-direction:row;overflow-x:auto}}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 20px;background:var(--main);color:#fff;position:sticky;top:0;z-index:2}
+header b{font-size:22px;margin-right:auto}header input{flex:1;min-width:180px}
+.page{max-width:1200px;margin:auto;padding:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px}.chips button{background:var(--card);color:var(--ink)}.chips .on{background:var(--main);color:#fff}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+article{background:var(--card);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px}article h3{margin:0;font-size:15px}
+.photo{height:150px;display:grid;place-items:center;font-size:56px;color:var(--main)}.photo img{max-width:100%;max-height:150px}
+article button,.buy{background:#ffc220;color:#172033;border-color:#ffc220;margin-top:auto;font-weight:600}
+.drop{display:grid;gap:6px;text-align:center;border:2px dashed var(--main);cursor:pointer}
