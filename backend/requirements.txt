@@ -1,0 +1,7 @@
+flask==3.*
+flask-cors>=5
+flask-limiter>=3.8,<4
+pymongo>=4.10
+PyJWT>=2.10
+gunicorn>=23
+openpyxl>=3.1
