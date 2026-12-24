@@ -1,0 +1,4 @@
+{"name":"billing","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"vite build"},
+"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","jspdf":"^4.0.0","jspdf-autotable":"^5.0.2","qrcode":"^1.5.4"},
+"devDependencies":{"vite":"^6.0.0"}}
